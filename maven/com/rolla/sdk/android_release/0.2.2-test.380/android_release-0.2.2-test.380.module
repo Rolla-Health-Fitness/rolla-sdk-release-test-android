@@ -1,0 +1,207 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.rolla.sdk",
+    "module": "android_release",
+    "version": "0.2.2-test.380",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "no.nordicsemi.android",
+          "module": "dfu",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.rolla.sdk",
+          "module": "flutter_release",
+          "version": {
+            "requires": "0.2.2-test.380"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-d2913632a4578ee4d0b8b1c4a69888c8a0672c4b"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "android_release-0.2.2-test.380.aar",
+          "url": "android_release-0.2.2-test.380.aar",
+          "size": 1547605,
+          "sha512": "07071d973119089d72ca7066490be965c211cda2e1f3cb8ac7bdefb52b35cabe33ea27096078cd44711aaeb5a86ece3f316464f0408dfca4b42e613369921c3f",
+          "sha256": "2f3cd6ea4a12440fc7286c427fceb7ea1d8feeda40d426c6481db6146e51100d",
+          "sha1": "4b2eab4b511ddb4fadbe0c3526a0fc31c8702b91",
+          "md5": "9dee6ce95a2e2abfd1d32265f6cd6796"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-location",
+          "version": {
+            "requires": "21.3.0"
+          }
+        },
+        {
+          "group": "androidx.health.connect",
+          "module": "connect-client",
+          "version": {
+            "requires": "1.2.0-alpha02"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "hilt-android",
+          "version": {
+            "requires": "2.57.1"
+          }
+        },
+        {
+          "group": "no.nordicsemi.android",
+          "module": "dfu",
+          "version": {
+            "requires": "2.9.0"
+          }
+        },
+        {
+          "group": "com.rolla.sdk",
+          "module": "flutter_release",
+          "version": {
+            "requires": "0.2.2-test.380"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "flutter_embedding_release",
+          "version": {
+            "requires": "1.0.0-d2913632a4578ee4d0b8b1c4a69888c8a0672c4b"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "arm64_v8a_release",
+          "version": {
+            "requires": "1.0.0-d2913632a4578ee4d0b8b1c4a69888c8a0672c4b"
+          }
+        },
+        {
+          "group": "io.flutter",
+          "module": "armeabi_v7a_release",
+          "version": {
+            "requires": "1.0.0-d2913632a4578ee4d0b8b1c4a69888c8a0672c4b"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "android_release-0.2.2-test.380.aar",
+          "url": "android_release-0.2.2-test.380.aar",
+          "size": 1547605,
+          "sha512": "07071d973119089d72ca7066490be965c211cda2e1f3cb8ac7bdefb52b35cabe33ea27096078cd44711aaeb5a86ece3f316464f0408dfca4b42e613369921c3f",
+          "sha256": "2f3cd6ea4a12440fc7286c427fceb7ea1d8feeda40d426c6481db6146e51100d",
+          "sha1": "4b2eab4b511ddb4fadbe0c3526a0fc31c8702b91",
+          "md5": "9dee6ce95a2e2abfd1d32265f6cd6796"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "android_release-0.2.2-test.380-sources.jar",
+          "url": "android_release-0.2.2-test.380-sources.jar",
+          "size": 408396,
+          "sha512": "53000f803464d3049518b118bfa231565bb93915cadd83b31dffeeb074393949644bd194b0de0a923c91966aab63cce4e16ed3ae39206bb131d1f7753987e0dc",
+          "sha256": "e8be4e3eab00da5ff213e24ee8efa9a8bc4625f9b3496548ca52d322a5bd2e0c",
+          "sha1": "1b6176f023cbdb1c014ec676dcb3995b01a62678",
+          "md5": "d2f538b3d78f56c1a05ed291f096f81e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "android_release-0.2.2-test.380-javadoc.jar",
+          "url": "android_release-0.2.2-test.380-javadoc.jar",
+          "size": 2548329,
+          "sha512": "0f92fc98191ddc6ad6f26223d3dec6e6f6fa0d0953065c550addaa90cceda503a7f5539723e80d0518d7447bcba7224b49204695de78c90d04f3fa218097c177",
+          "sha256": "2a38a8522df416b5ec2dfe4516a58dbaf9275db40bdb8305c5b90f6c77434305",
+          "sha1": "973c4958c0ddaabb58a689ef7305b1750ca33fdc",
+          "md5": "be8f1bbc050213019f6f9ba223c1f2dc"
+        }
+      ]
+    }
+  ]
+}
