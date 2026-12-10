@@ -153,11 +153,11 @@
         {
           "name": "camera_android_camerax_release-1.0-javadoc.jar",
           "url": "camera_android_camerax_release-1.0-javadoc.jar",
-          "size": 1115973,
-          "sha512": "706151af3b8ada1f1940fd4f3a5fde1432c7ae223cde14747f9d9abfb3acb4c31500e95957d7b56a1e2ded4f4f61e941f5f15ac6958322040987d3f68ae02661",
-          "sha256": "7dac1810f4328a970df1cc14827815c9e154593902c68c0c7651f826ff9310b3",
-          "sha1": "fc24b0ccfc80d4efa0048182e38cdb1634abad62",
-          "md5": "db02023871fd73bbb94f20133a9e54de"
+          "size": 1117729,
+          "sha512": "2a4dd0642b21aa8dc687c914f705da0e01dcec99e05ba17f0efa71ee8c755028df1887b8104f2f3e9e76e3d89fe1846fa89733c4dd4e4f613aecd9ff6fe65d43",
+          "sha256": "a1e645caf82e3fd0ba0d7846fc2127444974d41fef5d155bdd889cda8d80cad8",
+          "sha1": "d9d3fbea0e9430de51e9bc9984826c1468d80e89",
+          "md5": "f0d6e64c6359e42b96289a5a4e83c5e0"
         }
       ]
     }

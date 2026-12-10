@@ -118,11 +118,11 @@
         {
           "name": "flutter_secure_storage_release-1.0-javadoc.jar",
           "url": "flutter_secure_storage_release-1.0-javadoc.jar",
-          "size": 307682,
-          "sha512": "eebfd1c7b3dd970f9614acdf5ad5a9d718035dac1217ef6244dcb9bf7b9ea7f0658dbbcd9447695bdbfff0a1317cbb3fa130931deb07f4b23cae14e9f3014d5f",
-          "sha256": "ca2bb12a50486943c2e98739122f23d8f12a620be86b7737af6a82ee28f6b8b8",
-          "sha1": "736e38b0a86f0782d331a517936061f931db5b68",
-          "md5": "408e60bc1e2df34415f23414b4017af3"
+          "size": 307706,
+          "sha512": "5c362d29591e092c177caef984e5383a2bc8b37268cbee1efd7141becae4d1be58d8236106b35c534366d10ac2e3217c508904e5d0d54fd6f5982da796477839",
+          "sha256": "7ad736533f16e96b2396ff200b6d06d1e23cabe1d585025215160e24d3f5fbdb",
+          "sha1": "7ae02c01ca4173d93fcb62ed37806dd8b75a25cf",
+          "md5": "6964a8acdf386f6cf100667819407052"
         }
       ]
     }
