@@ -125,11 +125,11 @@
         {
           "name": "flutter_web_auth_2_release-1.0-javadoc.jar",
           "url": "flutter_web_auth_2_release-1.0-javadoc.jar",
-          "size": 359538,
-          "sha512": "825bd9a88cf6b52e975593954cfecab21d88788b9b2f6134da664ec3b2c667d7afb0f3ce36970712c3b995a385134bddb8fe868924f20a4fbc88c2f0c33fc3eb",
-          "sha256": "1879c463d0f7f3490f1d99c93c7ce7ccaf06897571bb6f940c2f84b1033fbeb2",
-          "sha1": "022bc49025686a02af2aa305f5bcf870b1e078e6",
-          "md5": "57755eec5e67bec616d3a44ac2686419"
+          "size": 359625,
+          "sha512": "6942b3cbbfb6d0640cb6b18eab30840e9ae57ab4f313c52caf2a492daff7e828a9f090e792225c28912f40ad0ca82906d7f5ed8f45d28fc1c66b16421e396a78",
+          "sha256": "cc8e41e40456de2ea0422b17104a0eb390fc8763dfc5048f29f89c7df37dab0d",
+          "sha1": "420ec59f184d68cf31727b43b6ef9279aac76c33",
+          "md5": "486231e8a4edfb16e9fd170da90ed3f0"
         }
       ]
     }
