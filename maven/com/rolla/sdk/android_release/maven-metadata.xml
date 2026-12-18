@@ -3,10 +3,10 @@
   <groupId>com.rolla.sdk</groupId>
   <artifactId>android_release</artifactId>
   <versioning>
-    <latest>0.2.4-test.389</latest>
-    <release>0.2.4-test.389</release>
+    <latest>0.2.4-test.390</latest>
+    <release>0.2.4-test.390</release>
     <versions>
-      <version>0.2.4-test.389</version>    </versions>
-    <lastUpdated>20261218125601</lastUpdated>
+      <version>0.2.4-test.390</version>    </versions>
+    <lastUpdated>20261218151155</lastUpdated>
   </versioning>
 </metadata>
