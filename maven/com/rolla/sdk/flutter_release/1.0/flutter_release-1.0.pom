@@ -55,12 +55,6 @@
       <scope>compile</scope>
     </dependency>
     <dependency>
-      <groupId>com.lib.flutter_blue_plus</groupId>
-      <artifactId>flutter_blue_plus_android_release</artifactId>
-      <version>1.0</version>
-      <scope>compile</scope>
-    </dependency>
-    <dependency>
       <groupId>com.dexterous.flutterlocalnotifications</groupId>
       <artifactId>flutter_local_notifications_release</artifactId>
       <version>1.0</version>
@@ -87,12 +81,6 @@
     <dependency>
       <groupId>com.linusu.flutter_web_auth_2</groupId>
       <artifactId>flutter_web_auth_2_release</artifactId>
-      <version>1.0</version>
-      <scope>compile</scope>
-    </dependency>
-    <dependency>
-      <groupId>com.baseflow.geolocator</groupId>
-      <artifactId>geolocator_android_release</artifactId>
       <version>1.0</version>
       <scope>compile</scope>
     </dependency>

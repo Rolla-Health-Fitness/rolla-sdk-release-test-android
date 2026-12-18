@@ -153,11 +153,11 @@
         {
           "name": "video_player_android_release-1.0-javadoc.jar",
           "url": "video_player_android_release-1.0-javadoc.jar",
-          "size": 468731,
-          "sha512": "32e7655eafef76e4baa27d1f26d8f2811f74ee6c8c59aced727f04df8328d5e1c838dca46e4ad6bf7e14372b2d2bb928a1d564d49dd70606b50f0b87c84a2d19",
-          "sha256": "20739bae3a946d9942f9bdcfc6f866903e59e24363f6ac4bde5a71eb598b89ca",
-          "sha1": "9b35c13e32257d377db3277b5df57990129777b8",
-          "md5": "02b972da27bfc730b53f72f2526bebcc"
+          "size": 468668,
+          "sha512": "5ba9b45867afeb39f73457bda57a5ab781594d30aa9172e5c15a3299fbb9ca969888c9aa1bd3fe69f66a5df07e8a4ca4bcb2428c2e194f782d91f5c109413a52",
+          "sha256": "ed04fe48b5a6798dcc979dd4c3a6f2ffe21897ae96fb40803c66f7faa2bbdbd6",
+          "sha1": "0a77e778b35475aac71df12db7671cd5fd505016",
+          "md5": "aebbc531ec8876a87fefb133838e4380"
         }
       ]
     }

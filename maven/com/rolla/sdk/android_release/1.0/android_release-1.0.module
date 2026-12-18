@@ -35,11 +35,11 @@
         {
           "name": "android_release-1.0.aar",
           "url": "android_release-1.0.aar",
-          "size": 1606287,
-          "sha512": "c4bd498d8cd9a1dea288bba5bde2b850e570fc8394392c465234f0bebc5090c6f2b4c000781d31c13f9dd79eaec0e7da6e15d4ed8ea8e02d27027407c6ad5f36",
-          "sha256": "f0c7fb1a30ae5a8773e6275e1708ce2f115b0cd6fcb98cf84bfaa59912a875b3",
-          "sha1": "be1a84cf46dae995ca9b4e1d14c78f573a2a8724",
-          "md5": "de0d83d2d33f72badab26bc1ed89be09"
+          "size": 1623217,
+          "sha512": "3a187a132f22ccfb68211d97a15043fcb427ca35e73fc37884eb46b34fb5685068365d9a18073c1e46b2a33239c4f0cfb91cc251f48b6b9140e6c1ea73328271",
+          "sha256": "e0dd88590c1ed39dfce985bbe042280375720c4c1acb5cf65ab5bf1b5602f824",
+          "sha1": "0d20af8315e7c7c3866d6c781b2c3f169ca14022",
+          "md5": "86c7fede1b5064320ddbe97faca632c7"
         }
       ]
     },
@@ -113,11 +113,11 @@
         {
           "name": "android_release-1.0.aar",
           "url": "android_release-1.0.aar",
-          "size": 1606287,
-          "sha512": "c4bd498d8cd9a1dea288bba5bde2b850e570fc8394392c465234f0bebc5090c6f2b4c000781d31c13f9dd79eaec0e7da6e15d4ed8ea8e02d27027407c6ad5f36",
-          "sha256": "f0c7fb1a30ae5a8773e6275e1708ce2f115b0cd6fcb98cf84bfaa59912a875b3",
-          "sha1": "be1a84cf46dae995ca9b4e1d14c78f573a2a8724",
-          "md5": "de0d83d2d33f72badab26bc1ed89be09"
+          "size": 1623217,
+          "sha512": "3a187a132f22ccfb68211d97a15043fcb427ca35e73fc37884eb46b34fb5685068365d9a18073c1e46b2a33239c4f0cfb91cc251f48b6b9140e6c1ea73328271",
+          "sha256": "e0dd88590c1ed39dfce985bbe042280375720c4c1acb5cf65ab5bf1b5602f824",
+          "sha1": "0d20af8315e7c7c3866d6c781b2c3f169ca14022",
+          "md5": "86c7fede1b5064320ddbe97faca632c7"
         }
       ]
     },
@@ -133,11 +133,11 @@
         {
           "name": "android_release-1.0-sources.jar",
           "url": "android_release-1.0-sources.jar",
-          "size": 419732,
-          "sha512": "8737ac17931114942b1749ba5904042e78f16111aba075cb409d2b297c4940f4545260ab59d490dd6095849bf3b2ecd88763254ba25a833c89d0dee1d11e4ae4",
-          "sha256": "ee80b54c51393b27d15bd0df6cefae980d1540ef155e42780d7e781ec472f815",
-          "sha1": "c4d101054b105a68304f3f68ae9ee6d8e2f6abc5",
-          "md5": "cc9db8c3866f59331217f6a29759c114"
+          "size": 423508,
+          "sha512": "759420f4a55da49b6c6c8caa3b9960fa07839831ecd4a3a6f7a3c82d11be17bdf2b4490a4714c06d6403cd90087365411c5de0a5be0ab56769de7eef74483991",
+          "sha256": "e5a8bfa73b3b37dd88dc41fb9d364bcc43d6b4dcfba957dec8950252bae11ce6",
+          "sha1": "9422afdde67fec0bd3794ef0277e88b8c4c7613a",
+          "md5": "2d099870a60583cc6408f9c60dd4a638"
         }
       ]
     },
@@ -153,11 +153,11 @@
         {
           "name": "android_release-1.0-javadoc.jar",
           "url": "android_release-1.0-javadoc.jar",
-          "size": 2628806,
-          "sha512": "202ae24545e684d69012fab721c4f9c7fb27c8ef92a2c62d66286fa7d6c6ee1ea04b3a3d8dd1025daccdad5144a2c8dddf5e3be2cd2ccf3f235e346e74abdfd8",
-          "sha256": "3c1373fc5a587533c0283460d3abff260c1a61d03e640936ef1c40552376f1ea",
-          "sha1": "f3c55814257eb9b5043fa7b22af13b883d758844",
-          "md5": "109546554ed828f56cac5575b05a6852"
+          "size": 2633292,
+          "sha512": "a008bfaf09b914291ccfc021401c96890a5a89b405fd60c6b712a38f9602e26f6fda58fbbd4da29943a40a29917a89c519bd85f9d62a123222086a803ca0d593",
+          "sha256": "29247cae6a80e963b7d1196915e4cd31458d7c083af4c0c351dd38cdc20bddb1",
+          "sha1": "d01fdd33121c9fd423132490d5be6121f8aff85b",
+          "md5": "85e54a617444fe8261b59732db03c4b4"
         }
       ]
     }

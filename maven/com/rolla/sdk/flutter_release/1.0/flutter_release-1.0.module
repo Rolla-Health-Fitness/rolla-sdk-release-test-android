@@ -73,13 +73,6 @@
           }
         },
         {
-          "group": "com.lib.flutter_blue_plus",
-          "module": "flutter_blue_plus_android_release",
-          "version": {
-            "requires": "1.0"
-          }
-        },
-        {
           "group": "com.dexterous.flutterlocalnotifications",
           "module": "flutter_local_notifications_release",
           "version": {
@@ -110,13 +103,6 @@
         {
           "group": "com.linusu.flutter_web_auth_2",
           "module": "flutter_web_auth_2_release",
-          "version": {
-            "requires": "1.0"
-          }
-        },
-        {
-          "group": "com.baseflow.geolocator",
-          "module": "geolocator_android_release",
           "version": {
             "requires": "1.0"
           }
@@ -217,11 +203,11 @@
         {
           "name": "flutter_release-1.0.aar",
           "url": "flutter_release-1.0.aar",
-          "size": 31543156,
-          "sha512": "3270e1a19b663fc9a207865180ce03dcb2dd29f388dcef13fda0360e1e0eef78ef685bfdbeb7f18ca1bfb72d7f83319e92bfbcdb92109a7de2517c7f18e597cd",
-          "sha256": "f634eb2c6661fd6321c3708fbb2a38d2055d25658ff0521c4b6c1269824de5cd",
-          "sha1": "b343113cc65b2370afd36dd16b11793e38cd0fd1",
-          "md5": "7ff2a4b70ad7ab90e87b085a6388472f"
+          "size": 31424833,
+          "sha512": "4ac9cd982f0c6dfc2db34bead16240e76a6dd8441d58dc573d3151bc70b789c6cade7a577f811eea952e6d5862a4495c26d311f7daf4d66940e080a64d628821",
+          "sha256": "85041b65edcc092aa119e08582074376403091324b1a1f89cc94a17cfafa6d57",
+          "sha1": "0badeb255ba9fb8c7a9f12c517ef010409a4c016",
+          "md5": "47fe1225390b621ab0fac869cb8e4ec6"
         }
       ]
     },
@@ -284,13 +270,6 @@
           }
         },
         {
-          "group": "com.lib.flutter_blue_plus",
-          "module": "flutter_blue_plus_android_release",
-          "version": {
-            "requires": "1.0"
-          }
-        },
-        {
           "group": "com.dexterous.flutterlocalnotifications",
           "module": "flutter_local_notifications_release",
           "version": {
@@ -321,13 +300,6 @@
         {
           "group": "com.linusu.flutter_web_auth_2",
           "module": "flutter_web_auth_2_release",
-          "version": {
-            "requires": "1.0"
-          }
-        },
-        {
-          "group": "com.baseflow.geolocator",
-          "module": "geolocator_android_release",
           "version": {
             "requires": "1.0"
           }
@@ -428,11 +400,11 @@
         {
           "name": "flutter_release-1.0.aar",
           "url": "flutter_release-1.0.aar",
-          "size": 31543156,
-          "sha512": "3270e1a19b663fc9a207865180ce03dcb2dd29f388dcef13fda0360e1e0eef78ef685bfdbeb7f18ca1bfb72d7f83319e92bfbcdb92109a7de2517c7f18e597cd",
-          "sha256": "f634eb2c6661fd6321c3708fbb2a38d2055d25658ff0521c4b6c1269824de5cd",
-          "sha1": "b343113cc65b2370afd36dd16b11793e38cd0fd1",
-          "md5": "7ff2a4b70ad7ab90e87b085a6388472f"
+          "size": 31424833,
+          "sha512": "4ac9cd982f0c6dfc2db34bead16240e76a6dd8441d58dc573d3151bc70b789c6cade7a577f811eea952e6d5862a4495c26d311f7daf4d66940e080a64d628821",
+          "sha256": "85041b65edcc092aa119e08582074376403091324b1a1f89cc94a17cfafa6d57",
+          "sha1": "0badeb255ba9fb8c7a9f12c517ef010409a4c016",
+          "md5": "47fe1225390b621ab0fac869cb8e4ec6"
         }
       ]
     },
@@ -448,11 +420,11 @@
         {
           "name": "flutter_release-1.0-sources.jar",
           "url": "flutter_release-1.0-sources.jar",
-          "size": 1762,
-          "sha512": "1cf1eda65eda5f71d72cb0e17f0562b1e6d630aac360d60ba4407aecfb84dcfeae4b2f4eefa73cfae62010a099e82a1ed87334f3825f5e60f9b4bd24d339e890",
-          "sha256": "a4343cdf3eb1173b575e9a3ed219b8740cc87a8f613817848a07336df7c7743d",
-          "sha1": "9661a36f234406d4d69972d2a6bf596ea69d5ed6",
-          "md5": "e008b4f6ccf7e3724cc3e94d51fb5e75"
+          "size": 1719,
+          "sha512": "cce38dfd53da1c58f660247cba879ebcb1f9e74625270abb0a9a1ac5efd563bdc52a96d1211c872d6be4564652bfc160d9bdaa617d3f0adba5b89c0d72a4c44f",
+          "sha256": "93b18f2c3b11663bb0160da7c10b5cba3299f71033563d60de9dcb6e5eaadac5",
+          "sha1": "979b94f7d0ec28026e8c5c41ce867a5f4f16b86e",
+          "md5": "b4e093962323fd724a70c5270e9f84b5"
         }
       ]
     },
